@@ -1,0 +1,48 @@
+   body {
+      background-color: black;
+      color: white;
+    }
+
+    .navbar-brand,
+    .nav-link,
+    .dropdown-item {
+      color: white;
+    }
+
+    .dropdown-menu {
+      background-color: #111;
+    }
+
+    .dropdown-item:hover {
+      background-color: #222;
+      color: white;
+    }
+
+    .card img {
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 40px 0 20px;
+    }
+
+    .section-title a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section-title a:hover {
+      text-decoration: underline;
+     }
+
+     .navbar-toggler {
+  border-color: white;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
